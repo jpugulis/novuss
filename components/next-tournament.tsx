@@ -2,9 +2,10 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import { CalendarDays, Clock, Gift, MapPin, Snowflake, TreePine } from "lucide-react";
+import Image from "next/image";
 
 const GOOGLE_CALENDAR_URL =
-  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%F0%9F%8E%84%20Novusa%20Ziemassv%C4%93tku%20turn%C4%ABrs%20-%20decembris&dates=20261219T190000/20261220T010000&ctz=Europe%2FRiga&details=Sezonas%20nosl%C4%93guma%20Ziemassv%C4%93tku%20turn%C4%ABrs!%20No%2019%20iera%C5%A1an%C4%81s%2C%20ap%2020%20s%C4%81kam%20sp%C4%93l%C4%93t!&location=Retro%20Auto%20muzejs";
+  "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%F0%9F%8E%84%20Novusa%20Ziemassv%C4%93tku%20turn%C4%ABrs%20-%20decembris&dates=20261219T180000/20261220T000000&ctz=Europe%2FRiga&details=Sezonas%20nosl%C4%93guma%20Ziemassv%C4%93tku%20turn%C4%ABrs!%20S%C4%81kums%2018%3A00%20-%20%C5%A1oreiz%20sestdien%C4%81%20un%20agr%C4%81k%20nek%C4%81%20parasti!&location=Retro%20Auto%20muzejs";
 
 // Fixed positions so server and client render the same snowfall.
 const SNOWFLAKES = [
@@ -77,7 +78,7 @@ export function NextTournament() {
                   style={{ background: `linear-gradient(90deg, ${XMAS_RED}, ${XMAS_GREEN})` }}
                 >
                   <TreePine className="w-4 h-4" />
-                  Ziemassvētku speciāls
+                  Ziemassvētku speciālais
                 </div>
               </div>
 
@@ -96,11 +97,29 @@ export function NextTournament() {
               </div>
             </div>
 
+            <figure className="relative border-b border-border">
+              <div className="relative aspect-[16/9] md:aspect-[2/1]">
+                <Image
+                  src="/images/2024-final-group.png"
+                  alt="2024. gada Ziemassvētku turnīra kopbilde - visi spēlētāji pie novusa galda un egles"
+                  fill
+                  sizes="(min-width: 1024px) 1024px, 100vw"
+                  className="object-cover object-[50%_55%]"
+                />
+                <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-card to-transparent" />
+              </div>
+              <figcaption className="absolute bottom-3 left-6 md:left-8 text-xs md:text-sm text-muted-foreground">
+                2024. gada Ziemassvētku turnīrs - visi kopā 🎄
+              </figcaption>
+            </figure>
+
             <div className="relative p-6 md:p-8 grid gap-4 md:grid-cols-[1fr_auto] items-center">
               <div className="space-y-3">
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <Clock className="w-4 h-4 text-primary" />
-                  <span>No 19 ierašanās, ap 20 sākam spēlēt!</span>
+                  <span>
+                    <strong className="text-foreground">Sākums 18:00</strong> - šoreiz sestdienā un agrāk nekā parasti!
+                  </span>
                 </div>
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <MapPin className="w-4 h-4 text-primary" />
