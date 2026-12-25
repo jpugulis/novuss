@@ -85,6 +85,8 @@
     { "fullName": "Liene", "nickname": "Liene", "aliases": [] },
     { "fullName": "Silga", "nickname": "Silga", "aliases": [] },
     { "fullName": "Root", "nickname": "Root", "aliases": [] },
-    { "fullName": "Artis D. (uzvārds nezināms)", "nickname": "Artis D.", "aliases": ["Artis D"] }
+    { "fullName": "Artis D. (uzvārds nezināms)", "nickname": "Artis D.", "aliases": ["Artis D"] },
+    { "fullName": "Katrīna F. (uzvārds nezināms)", "nickname": "Katrīna F.", "aliases": ["Katrīna F"] },
+    { "fullName": "Artūrs K. (uzvārds nezināms)", "nickname": "Artūrs K.", "aliases": ["Artūrs K"] }
   ]
 }

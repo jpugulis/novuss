@@ -68,7 +68,15 @@ Tiekamies jau drīz Retro auto muzejs viesmīlīgajās telpās uz jaunā gada sa
 Priekā!`,
   },
   2026: {
-    comment: `2026. gada sezona iesākusies jaudīgi un ar katru mēnesi dod jaunu materiālu apskatnieka komentāriem.`,
+    comment: `Dzinča ir 2026. gada čempions! 171 TOP8 punkts, piecas uzvaras (marts, maijs, jūnijs, oktobris, novembris) un 47 štoses - pirmais sezonas tituls, kas pārtrauc Repčas trīs gadu valdīšanu. Pērn līdz kronim pietrūka 5 punktu un vienas štoses, šogad jautājumu vairs nav. Un tas viss ar tikai 8 apmeklētiem turnīriem no 12 - ieskaitē gāja katrs punkts!
+
+TomyG - 2.vieta ar 157 TOP8 punktiem, taču kopā pa visu gadu savākti 193 punkti, visvairāk no visiem. Trīs uzvaras (janvāris, februāris, decembris), 100% apmeklējums un kopvērtējuma līderis no janvāra līdz pat oktobrim.
+
+Orļiks ar 119 punktiem noturēja 3.vietu, tikai 3 punktus priekšā Ziemim (116). Vēl ciešāk aiz viņiem - Rūdis un Tūja abi ar 107, un 5.vietu Rūdim atdeva tikai lielāka punktu kopsumma. Pūgulis 7. ar 93 punktiem, bet štošu tabulā 3.vietā ar 18 štosēm aiz Dzinčas (47) un TomyG (23).
+
+Visus 12 turnīrus nospēlēja tikai trīs - TomyG, Orļiks un Zane. Rekords - 26 dalībnieki jūlijā, un gada laikā pie galda stājās ap 50 dažādu spēlētāju.
+
+Paldies visiem par sezonu un namatēvam Orļikam par viesmīlību! Tiekamies 2027. gadā!`,
     monthlyComments: [
       {
         month: "Janvāris",
@@ -172,6 +180,24 @@ TomyG šoreiz 5.-6. vietā un kopvērtējuma līdera krēsls jāatdod. Pūgulim 
 
 Decembrī - sezonas noslēguma Ziemassvētku turnīrs, kurā izšķirsies, vai Dzinča nosargās kroni!`,
       },
+      {
+        month: "Decembris",
+        comment: `Sezonas noslēguma Ziemassvētku turnīrs pulcēja 24 rubakus, un beidzās tieši tā, kā pienākas - ar abiem kopvērtējuma līderiem lielajā finālā!
+
+Dzinča līdz finālam aizgāja bez nevienas zaudētas spēles - pieci mači, pieci 2:0: Roberta, Bulis, Areta, Rūdis un uzvarētāju zara finālā arī TomyG. 8 štoses, vakara štošu karalis. Likās, ka scenārijs jau uzrakstīts...
+
+Bet TomyG domāja citādi! Zaudētāju zara finālā ar 2:1 apturēts Ziemis, un lielajā finālā revanšs Dzinčam ar 3:1 un 3 štosēm! Kopā vakarā 6 štoses un trešā uzvara šosezon. Déjà vu - arī 2024. gada decembrī TomyG finālā pārspēja tieši Dzinču!
+
+Kronis vakarā TomyG, bet sezonas kronis - Dzinčam! 171 pret 157 TOP8 punktiem. Un intriga bija īsta: ja Dzinča decembrī nebūtu ieradies, ar šo uzvaru TomyG viņu būtu apsteidzis - 157 pret 151!
+
+Ziemis atkal nospēlēja maratonu. Zaudējums Pūgulim 0:2 jau pirmajā mačā, un tad sešas uzvaras pēc kārtas zaudētāju zarā: Artūrs K., Bulis, Endijs, Kārlis, Rūdis un visbeidzot revanšs Pūgulim ar 2:1. 3.vieta un 2 štoses! Līdz Orļika 3.vietai kopvērtējumā gan pietrūka 3 punktu.
+
+Pūgulis - 4.vieta: 2:0 pret Ziemi, Birkantu un Endiju, tad TomyG pusfinālā izrādījās par stipru. Artim sezonas labākais rezultāts, dalīta 5.-6.vieta ar Rūdi, un pa ceļam 2:0 pret Katrīnu F., Noru un Laimu. Laima ar štosi un 7.-8. vietu apliecina, ka novembra TOP4 nebija nejaušība.
+
+22 štoses vakarā - trešo mēnesi pēc kārtas tieši tikpat! Prieks pie galda redzēt arī Katrīnu F., Artūru K., Noru un Uģi!
+
+Priecīgus Ziemassvētkus un lai jaunajā gadā štoses krīt pašas!`,
+      },
     ],
   },
 };
@@ -208,7 +234,30 @@ export const seasons: Season[] = (rawSeasons as RawSeason[])
   }))
   .sort((a, b) => b.year - a.year);
 
+/** Sezona ir noslēgusies, ja nospēlēts decembra turnīrs vai jau sākusies jaunāka sezona. */
+export function isSeasonFinished(season: Season): boolean {
+  return (
+    season.year < seasons[0].year ||
+    (season.months ?? []).some((month) => month.month === "Decembris")
+  );
+}
+
 export const galleryImages = [
+  {
+    src: "/images/Dec2026-cempions-tomyg.jpeg",
+    caption: "Decembra čempions TomyG - 6 štoses un revanšs finālā!",
+    year: 2026,
+  },
+  {
+    src: "/images/Dec2026-top3.jpeg",
+    caption: "Decembra TOP3 - TomyG, Dzintis un Ziemis",
+    year: 2026,
+  },
+  {
+    src: "/images/decembris2026-tablo.jpeg",
+    caption: "Decembra tablo - 24 spēlētāji un 22 štoses",
+    year: 2026,
+  },
   {
     src: "/images/2026-dzintis_uzvar_ari_pirmdiena.jpeg",
     caption: "Novembra čempions Dzintis - uzvar arī pirmdienā!",

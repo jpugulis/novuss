@@ -11334,72 +11334,72 @@
     "players": [
       {
         "name": "TomyG",
-        "top8": 142,
-        "stoses": 17,
-        "top8avg": 17.8,
-        "punktiKopa": 168,
-        "avg": 15.3,
-        "tournaments": 11,
+        "top8": 157,
+        "stoses": 23,
+        "top8avg": 19.6,
+        "punktiKopa": 193,
+        "avg": 16.1,
+        "tournaments": 12,
         "position": 1
       },
       {
         "name": "Dzinča",
-        "top8": 151,
-        "stoses": 39,
-        "top8avg": 18.9,
-        "punktiKopa": 151,
-        "avg": 21.6,
-        "tournaments": 7,
+        "top8": 171,
+        "stoses": 47,
+        "top8avg": 21.4,
+        "punktiKopa": 171,
+        "avg": 21.4,
+        "tournaments": 8,
         "position": 2
       },
       {
         "name": "Orļiks",
         "top8": 119,
-        "stoses": 12,
+        "stoses": 14,
         "top8avg": 14.9,
-        "punktiKopa": 137,
-        "avg": 12.5,
-        "tournaments": 11,
+        "punktiKopa": 146,
+        "avg": 12.2,
+        "tournaments": 12,
         "position": 3
       },
       {
         "name": "Ziemis",
-        "top8": 110,
-        "stoses": 14,
-        "top8avg": 13.8,
-        "punktiKopa": 116,
-        "avg": 12.9,
-        "tournaments": 9,
+        "top8": 116,
+        "stoses": 16,
+        "top8avg": 14.5,
+        "punktiKopa": 132,
+        "avg": 13.2,
+        "tournaments": 10,
         "position": 4
       },
       {
         "name": "Rūdis",
-        "top8": 103,
+        "top8": 107,
         "stoses": 5,
-        "top8avg": 12.9,
-        "punktiKopa": 114,
-        "avg": 11.4,
-        "tournaments": 10,
+        "top8avg": 13.4,
+        "punktiKopa": 124,
+        "avg": 11.3,
+        "tournaments": 11,
         "position": 5
       },
       {
         "name": "Pūgulis",
-        "top8": 90,
-        "stoses": 17,
-        "top8avg": 11.3,
-        "punktiKopa": 102,
-        "avg": 10.2,
-        "tournaments": 10,
+        "top8": 93,
+        "stoses": 18,
+        "top8avg": 11.6,
+        "punktiKopa": 114,
+        "avg": 10.4,
+        "tournaments": 11,
         "position": 6
       },
       {
         "name": "Dāvis Vanags",
-        "top8": 101,
+        "top8": 107,
         "stoses": 12,
-        "top8avg": 12.6,
-        "punktiKopa": 101,
-        "avg": 14.4,
-        "tournaments": 7,
+        "top8avg": 13.4,
+        "punktiKopa": 107,
+        "avg": 13.4,
+        "tournaments": 8,
         "position": 7
       },
       {
@@ -11407,19 +11407,19 @@
         "top8": 74,
         "stoses": 3,
         "top8avg": 9.3,
-        "punktiKopa": 79,
-        "avg": 8.8,
-        "tournaments": 9,
+        "punktiKopa": 82,
+        "avg": 8.2,
+        "tournaments": 10,
         "position": 8
       },
       {
         "name": "Birkants",
-        "top8": 72,
+        "top8": 77,
         "stoses": 1,
-        "top8avg": 9,
-        "punktiKopa": 72,
-        "avg": 10.3,
-        "tournaments": 7,
+        "top8avg": 9.6,
+        "punktiKopa": 77,
+        "avg": 9.6,
+        "tournaments": 8,
         "position": 9
       },
       {
@@ -11427,9 +11427,9 @@
         "top8": 52,
         "stoses": 0,
         "top8avg": 6.5,
-        "punktiKopa": 60,
-        "avg": 6,
-        "tournaments": 10,
+        "punktiKopa": 63,
+        "avg": 5.7,
+        "tournaments": 11,
         "position": 10
       },
       {
@@ -11437,10 +11437,20 @@
         "top8": 45,
         "stoses": 0,
         "top8avg": 5.6,
-        "punktiKopa": 56,
-        "avg": 5.1,
-        "tournaments": 11,
+        "punktiKopa": 59,
+        "avg": 4.9,
+        "tournaments": 12,
         "position": 11
+      },
+      {
+        "name": "Artis Jansons",
+        "top8": 54,
+        "stoses": 2,
+        "top8avg": 6.8,
+        "punktiKopa": 57,
+        "avg": 6.3,
+        "tournaments": 9,
+        "position": 12
       },
       {
         "name": "Repča",
@@ -11450,27 +11460,27 @@
         "punktiKopa": 54,
         "avg": 13.5,
         "tournaments": 4,
-        "position": 12
-      },
-      {
-        "name": "Artis Jansons",
-        "top8": 47,
-        "stoses": 1,
-        "top8avg": 5.9,
-        "punktiKopa": 47,
-        "avg": 5.9,
-        "tournaments": 8,
         "position": 13
       },
       {
         "name": "Dāvīc",
-        "top8": 42,
+        "top8": 44,
         "stoses": 2,
-        "top8avg": 5.3,
-        "punktiKopa": 45,
+        "top8avg": 5.5,
+        "punktiKopa": 50,
         "avg": 5,
-        "tournaments": 9,
+        "tournaments": 10,
         "position": 14
+      },
+      {
+        "name": "Laima",
+        "top8": 42,
+        "stoses": 1,
+        "top8avg": 5.3,
+        "punktiKopa": 42,
+        "avg": 6,
+        "tournaments": 7,
+        "position": 15
       },
       {
         "name": "Katrīna Groza",
@@ -11480,7 +11490,17 @@
         "punktiKopa": 41,
         "avg": 6.8,
         "tournaments": 6,
-        "position": 15
+        "position": 16
+      },
+      {
+        "name": "Areta Puncule",
+        "top8": 40,
+        "stoses": 0,
+        "top8avg": 5,
+        "punktiKopa": 40,
+        "avg": 5,
+        "tournaments": 8,
+        "position": 17
       },
       {
         "name": "Tuncis",
@@ -11489,26 +11509,6 @@
         "top8avg": 4.8,
         "punktiKopa": 38,
         "avg": 6.3,
-        "tournaments": 6,
-        "position": 16
-      },
-      {
-        "name": "Areta Puncule",
-        "top8": 34,
-        "stoses": 0,
-        "top8avg": 4.3,
-        "punktiKopa": 34,
-        "avg": 4.9,
-        "tournaments": 7,
-        "position": 17
-      },
-      {
-        "name": "Laima",
-        "top8": 33,
-        "stoses": 0,
-        "top8avg": 4.1,
-        "punktiKopa": 33,
-        "avg": 5.5,
         "tournaments": 6,
         "position": 18
       },
@@ -11523,6 +11523,16 @@
         "position": 19
       },
       {
+        "name": "Katrīna Deja Mārtinsone",
+        "top8": 27,
+        "stoses": 0,
+        "top8avg": 3.4,
+        "punktiKopa": 27,
+        "avg": 4.5,
+        "tournaments": 6,
+        "position": 20
+      },
+      {
         "name": "Reinis",
         "top8": 25,
         "stoses": 0,
@@ -11530,16 +11540,6 @@
         "punktiKopa": 25,
         "avg": 25,
         "tournaments": 1,
-        "position": 20
-      },
-      {
-        "name": "Katrīna Deja Mārtinsone",
-        "top8": 24,
-        "stoses": 0,
-        "top8avg": 3,
-        "punktiKopa": 24,
-        "avg": 4.8,
-        "tournaments": 5,
         "position": 21
       },
       {
@@ -11574,12 +11574,12 @@
       },
       {
         "name": "Bulis",
-        "top8": 14,
-        "stoses": 1,
-        "top8avg": 1.8,
-        "punktiKopa": 14,
-        "avg": 7,
-        "tournaments": 2,
+        "top8": 19,
+        "stoses": 2,
+        "top8avg": 2.4,
+        "punktiKopa": 19,
+        "avg": 6.3,
+        "tournaments": 3,
         "position": 25
       },
       {
@@ -11633,6 +11633,16 @@
         "position": 30
       },
       {
+        "name": "Endijs",
+        "top8": 9,
+        "stoses": 0,
+        "top8avg": 1.1,
+        "punktiKopa": 9,
+        "avg": 4.5,
+        "tournaments": 2,
+        "position": 31
+      },
+      {
         "name": "Liene",
         "top8": 9,
         "stoses": 0,
@@ -11640,7 +11650,7 @@
         "punktiKopa": 9,
         "avg": 9,
         "tournaments": 1,
-        "position": 31
+        "position": 32
       },
       {
         "name": "Jānis Raibarts",
@@ -11650,7 +11660,17 @@
         "punktiKopa": 8,
         "avg": 4,
         "tournaments": 2,
-        "position": 32
+        "position": 33
+      },
+      {
+        "name": "Roberta",
+        "top8": 8,
+        "stoses": 0,
+        "top8avg": 1,
+        "punktiKopa": 8,
+        "avg": 4,
+        "tournaments": 2,
+        "position": 34
       },
       {
         "name": "Artis D.",
@@ -11660,7 +11680,7 @@
         "punktiKopa": 6,
         "avg": 6,
         "tournaments": 1,
-        "position": 33
+        "position": 35
       },
       {
         "name": "Inese Tiļļa",
@@ -11670,7 +11690,7 @@
         "punktiKopa": 6,
         "avg": 6,
         "tournaments": 1,
-        "position": 34
+        "position": 36
       },
       {
         "name": "Niks Apsītis",
@@ -11680,7 +11700,7 @@
         "punktiKopa": 6,
         "avg": 6,
         "tournaments": 1,
-        "position": 35
+        "position": 37
       },
       {
         "name": "Auce",
@@ -11690,7 +11710,27 @@
         "punktiKopa": 6,
         "avg": 6,
         "tournaments": 1,
-        "position": 36
+        "position": 38
+      },
+      {
+        "name": "Krišjānis",
+        "top8": 6,
+        "stoses": 0,
+        "top8avg": 0.8,
+        "punktiKopa": 6,
+        "avg": 3,
+        "tournaments": 2,
+        "position": 39
+      },
+      {
+        "name": "Nora",
+        "top8": 6,
+        "stoses": 0,
+        "top8avg": 0.8,
+        "punktiKopa": 6,
+        "avg": 6,
+        "tournaments": 1,
+        "position": 40
       },
       {
         "name": "Oskars Ineses",
@@ -11700,7 +11740,7 @@
         "punktiKopa": 5,
         "avg": 5,
         "tournaments": 1,
-        "position": 37
+        "position": 41
       },
       {
         "name": "Kaspars",
@@ -11710,17 +11750,17 @@
         "punktiKopa": 5,
         "avg": 5,
         "tournaments": 1,
-        "position": 38
+        "position": 42
       },
       {
-        "name": "Roberta",
+        "name": "Katrīna F.",
         "top8": 5,
         "stoses": 0,
         "top8avg": 0.6,
         "punktiKopa": 5,
         "avg": 5,
         "tournaments": 1,
-        "position": 39
+        "position": 43
       },
       {
         "name": "Patrīcija Raibarte",
@@ -11730,7 +11770,7 @@
         "punktiKopa": 3,
         "avg": 3,
         "tournaments": 1,
-        "position": 40
+        "position": 44
       },
       {
         "name": "Emīls",
@@ -11740,7 +11780,7 @@
         "punktiKopa": 3,
         "avg": 3,
         "tournaments": 1,
-        "position": 41
+        "position": 45
       },
       {
         "name": "Miers",
@@ -11750,27 +11790,7 @@
         "punktiKopa": 3,
         "avg": 3,
         "tournaments": 1,
-        "position": 42
-      },
-      {
-        "name": "Endijs",
-        "top8": 3,
-        "stoses": 0,
-        "top8avg": 0.4,
-        "punktiKopa": 3,
-        "avg": 3,
-        "tournaments": 1,
-        "position": 43
-      },
-      {
-        "name": "Krišjānis",
-        "top8": 3,
-        "stoses": 0,
-        "top8avg": 0.4,
-        "punktiKopa": 3,
-        "avg": 3,
-        "tournaments": 1,
-        "position": 44
+        "position": 46
       },
       {
         "name": "Rādis",
@@ -11780,7 +11800,7 @@
         "punktiKopa": 3,
         "avg": 3,
         "tournaments": 1,
-        "position": 45
+        "position": 47
       },
       {
         "name": "Root",
@@ -11790,7 +11810,27 @@
         "punktiKopa": 3,
         "avg": 3,
         "tournaments": 1,
-        "position": 46
+        "position": 48
+      },
+      {
+        "name": "Artūrs K.",
+        "top8": 3,
+        "stoses": 0,
+        "top8avg": 0.4,
+        "punktiKopa": 3,
+        "avg": 3,
+        "tournaments": 1,
+        "position": 49
+      },
+      {
+        "name": "Uģis Romanovskis",
+        "top8": 3,
+        "stoses": 0,
+        "top8avg": 0.4,
+        "punktiKopa": 3,
+        "avg": 3,
+        "tournaments": 1,
+        "position": 50
       }
     ],
     "months": [
@@ -12848,6 +12888,139 @@
           {
             "name": "Reinis Līviņš",
             "position": 17,
+            "points": 3
+          }
+        ]
+      },
+      {
+        "month": "Decembris",
+        "results": [
+          {
+            "name": "TomyG",
+            "position": 1,
+            "points": 25,
+            "stoses": 6
+          },
+          {
+            "name": "Dzinča",
+            "position": 2,
+            "points": 20,
+            "stoses": 8
+          },
+          {
+            "name": "Ziemis",
+            "position": 3,
+            "points": 16,
+            "stoses": 2
+          },
+          {
+            "name": "Pūgulis",
+            "position": 4,
+            "points": 12,
+            "stoses": 1
+          },
+          {
+            "name": "Rūdis",
+            "position": 5,
+            "points": 10
+          },
+          {
+            "name": "Artis Jansons",
+            "position": 6,
+            "points": 10,
+            "stoses": 1
+          },
+          {
+            "name": "Orļiks",
+            "position": 7,
+            "points": 9,
+            "stoses": 2
+          },
+          {
+            "name": "Laima",
+            "position": 8,
+            "points": 9,
+            "stoses": 1
+          },
+          {
+            "name": "Endijs",
+            "position": 9,
+            "points": 6
+          },
+          {
+            "name": "Dāvis Vanags",
+            "position": 10,
+            "points": 6
+          },
+          {
+            "name": "Nora",
+            "position": 11,
+            "points": 6
+          },
+          {
+            "name": "Areta Puncule",
+            "position": 12,
+            "points": 6
+          },
+          {
+            "name": "Bulis",
+            "position": 13,
+            "points": 5,
+            "stoses": 1
+          },
+          {
+            "name": "Dāvīc",
+            "position": 14,
+            "points": 5
+          },
+          {
+            "name": "Katrīna F.",
+            "position": 15,
+            "points": 5
+          },
+          {
+            "name": "Birkants",
+            "position": 16,
+            "points": 5
+          },
+          {
+            "name": "Artūrs K.",
+            "position": 17,
+            "points": 3
+          },
+          {
+            "name": "Uģis Romanovskis",
+            "position": 18,
+            "points": 3
+          },
+          {
+            "name": "Katrīna Deja Mārtinsone",
+            "position": 19,
+            "points": 3
+          },
+          {
+            "name": "Zane Vasermane",
+            "position": 20,
+            "points": 3
+          },
+          {
+            "name": "Roberta",
+            "position": 21,
+            "points": 3
+          },
+          {
+            "name": "Krišjānis",
+            "position": 22,
+            "points": 3
+          },
+          {
+            "name": "Artchy",
+            "position": 23,
+            "points": 3
+          },
+          {
+            "name": "Osīc",
+            "position": 24,
             "points": 3
           }
         ]

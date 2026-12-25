@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { MessageSquare, Quote, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
-import { seasons } from "@/lib/tournament-data";
+import { isSeasonFinished, seasons } from "@/lib/tournament-data";
 
 export function CommentarySection() {
   const [expandedYear, setExpandedYear] = useState<number | null>(seasons[0]?.year ?? 2025);
@@ -55,7 +55,7 @@ export function CommentarySection() {
                   <div className="text-left">
                     <h3 className="font-bold text-lg text-foreground">{season.year}. gada sezona</h3>
                     <p className="text-sm text-muted-foreground">
-                      {season.year === 2026
+                      {!isSeasonFinished(season)
                         ? "Sezona turpinās"
                         : season.players.length > 0
                         ? `Čempions: ${season.players[0].name} (${season.players[0].top8} TOP8 punkti)`
@@ -81,6 +81,19 @@ export function CommentarySection() {
                 <div className="p-5 pt-0 border-t border-border">
                   {season.monthlyComments && season.monthlyComments.length > 0 ? (
                     <div className="space-y-4 mt-4">
+                      {isSeasonFinished(season) && (
+                        <div className="relative rounded-xl border border-yellow-400/30 bg-yellow-400/10 p-6">
+                          <Quote className="absolute top-4 left-4 w-8 h-8 text-yellow-400/20" />
+                          <div className="relative z-10 pl-8">
+                            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-yellow-400 mb-3">
+                              Sezonas kopsavilkums
+                            </p>
+                            <p className="text-foreground whitespace-pre-line leading-relaxed">
+                              {season.comment}
+                            </p>
+                          </div>
+                        </div>
+                      )}
                       {[...season.monthlyComments].reverse().map((entry) => (
                         <div key={`${season.year}-${entry.month}`} className="relative bg-secondary/50 rounded-xl p-6">
                           <Quote className="absolute top-4 left-4 w-8 h-8 text-primary/20" />
